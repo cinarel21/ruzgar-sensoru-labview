@@ -1,0 +1,8 @@
+# LabVIEW yerel ayar dosyalari - kullaniciya ozel, paylasilmaz
+*.lvlps
+*.aliases
+
+# LabVIEW gecici / yedek
+*.vi~
+*.ctl~
+*.lvproj~
